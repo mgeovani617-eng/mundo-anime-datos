@@ -16,6 +16,26 @@
           "videos": { "es-LA": "https://media.w3.org/2010/05/sintel/trailer.mp4" }
         }
       ]
-    }
-  ]
-}
+    },
+        {
+      "id": "Demon Slayer",
+      "titulo": "Demon slayer",
+      "generos": ["Acción", "Comedia"],
+      "anio": 2026,
+      "estado": "En emisión",
+      "destacado": false,
+      "portada": "https://share.google/MiKg4t93saotY7DS3",
+      "sinopsis": "De qué trata.",
+      "episodios": [
+        {
+          "n": 1,
+          "titulo": "Capítulo 1",
+          "videos": { "es-LA": "https://enlace-del-video.mp4" }
+        },
+        {
+          "n": 2,
+          "titulo": "Capítulo 2",
+          "videos": { "es-LA": "https://enlace-del-video-2.mp4" }
+        }
+      ]
+        }
