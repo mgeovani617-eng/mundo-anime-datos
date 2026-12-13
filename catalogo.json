@@ -1,0 +1,21 @@
+{
+  "animes": [
+    {
+      "id": "mi-primer-anime",
+      "titulo": "Mi primer anime",
+      "generos": ["Acción"],
+      "anio": 2026,
+      "estado": "En emisión",
+      "destacado": true,
+      "portada": "",
+      "sinopsis": "Escribe aquí de qué trata.",
+      "episodios": [
+        {
+          "n": 1,
+          "titulo": "Capítulo de prueba",
+          "videos": { "es-LA": "https://media.w3.org/2010/05/sintel/trailer.mp4" }
+        }
+      ]
+    }
+  ]
+}
